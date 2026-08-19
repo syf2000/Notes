@@ -1,0 +1,231 @@
+{
+  "main": {
+    "id": "e80c0faf2ed131ab",
+    "type": "split",
+    "children": [
+      {
+        "id": "11c1c7e061667a76",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "86c41db1e1107687",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "医疗相关技能/学习计划表/SaMD介绍.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "SaMD介绍"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "c34796297b1c1370",
+    "type": "split",
+    "children": [
+      {
+        "id": "4910ff21ef43f927",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "0ceea7aa3c73c75b",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "文件列表"
+            }
+          },
+          {
+            "id": "884513b2956202af",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "搜索"
+            }
+          },
+          {
+            "id": "831979387f4152d4",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "书签"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "7bfc4052b1b5def5",
+    "type": "split",
+    "children": [
+      {
+        "id": "146ce9655d24ca61",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "3b24dbd78d2bc18a",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "医疗相关技能/学习计划表/SaMD介绍.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "反向链接"
+            }
+          },
+          {
+            "id": "55e61881f0d75a36",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "医疗相关技能/学习计划表/SaMD介绍.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "出链"
+            }
+          },
+          {
+            "id": "2cc7ac4230796649",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "标签"
+            }
+          },
+          {
+            "id": "8a470f8775999831",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "添加笔记属性"
+            }
+          },
+          {
+            "id": "9a380eb419309cf8",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "医疗相关技能/学习计划表/SaMD介绍.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "大纲"
+            }
+          }
+        ],
+        "currentTab": 1
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:打开快速切换": false,
+      "graph:查看关系图谱": false,
+      "canvas:新建白板": false,
+      "daily-notes:打开/创建今天的日记": false,
+      "templates:插入模板": false,
+      "command-palette:打开命令面板": false,
+      "bases:新建数据库": false
+    }
+  },
+  "active": "86c41db1e1107687",
+  "lastOpenFiles": [
+    "医疗相关技能/学习计划表/DICOM协议.md",
+    "医疗相关技能/学习计划表/软件质量协议.md",
+    "医疗相关技能/学习计划表/入门知识.md",
+    "医疗相关技能/风险管理.md",
+    "医疗相关技能/学习计划表.md",
+    "医疗相关技能/医疗软件质量体系.md",
+    "医疗相关技能/医疗设备通信.md",
+    "多线程笔记/Qt多线程.md",
+    "多线程笔记/线程池.md",
+    "医疗相关技能.md/风险管理.md",
+    "医疗相关技能/学习计划表/SaMD介绍.md",
+    "医疗相关技能/影像设备相关.md",
+    "医疗相关技能/学习计划表",
+    "医疗相关技能/其他技能.md",
+    "医疗相关技能/IEC 62304 和 YY／T 0664.md",
+    "医疗相关技能",
+    "多线程笔记",
+    "医疗相关技能.md/其他技能.md",
+    "医疗相关技能.md/学习计划表/SaMD介绍.md",
+    "医疗相关技能.md/学习计划表/DICOM协议.md",
+    "医疗相关技能.md/学习计划表/软件质量协议.md",
+    "医疗相关技能.md/学习计划表/入门知识.md",
+    "多线程笔记.md/Qt多线程.md",
+    "多线程笔记.md/线程池.md",
+    "学习计划表/DICOM协议.md",
+    "学习计划表/软件质量协议.md",
+    "学习计划表/SaMD介绍.md",
+    "学习计划表/入门知识.md",
+    "多线程/Qt QThreadPool + QRunnable.md",
+    "医疗相关技能.md/学习计划表",
+    "学习计划表",
+    "医疗相关技能.md.zip",
+    "多线程笔记.md.zip",
+    "技术总览图.canvas",
+    "socket",
+    "多线程"
+  ]
+}
