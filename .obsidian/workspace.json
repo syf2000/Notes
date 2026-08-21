@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "医疗相关技能/学习计划表/SaMD介绍.md",
+                "file": "示波器项目记录/显示端 数据优化算法.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "SaMD介绍"
+              "title": "显示端 数据优化算法"
             }
           }
         ]
@@ -99,7 +99,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "医疗相关技能/学习计划表/SaMD介绍.md",
+                "file": "示波器项目记录/显示端 数据优化算法.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -118,7 +118,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "医疗相关技能/学习计划表/SaMD介绍.md",
+                "file": "示波器项目记录/显示端 数据优化算法.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -161,7 +161,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "医疗相关技能/学习计划表/SaMD介绍.md",
+                "file": "示波器项目记录/显示端 数据优化算法.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -191,6 +191,10 @@
   },
   "active": "86c41db1e1107687",
   "lastOpenFiles": [
+    "通信/CRC校验算法.md",
+    "示波器项目记录/显示端 数据优化算法.md",
+    "示波器项目记录",
+    "医疗相关技能/学习计划表/SaMD介绍.md",
     "医疗相关技能/学习计划表/DICOM协议.md",
     "医疗相关技能/学习计划表/软件质量协议.md",
     "医疗相关技能/学习计划表/入门知识.md",
@@ -201,7 +205,6 @@
     "多线程笔记/Qt多线程.md",
     "多线程笔记/线程池.md",
     "医疗相关技能.md/风险管理.md",
-    "医疗相关技能/学习计划表/SaMD介绍.md",
     "医疗相关技能/影像设备相关.md",
     "医疗相关技能/学习计划表",
     "医疗相关技能/其他技能.md",
@@ -218,14 +221,12 @@
     "学习计划表/DICOM协议.md",
     "学习计划表/软件质量协议.md",
     "学习计划表/SaMD介绍.md",
-    "学习计划表/入门知识.md",
-    "多线程/Qt QThreadPool + QRunnable.md",
     "医疗相关技能.md/学习计划表",
     "学习计划表",
     "医疗相关技能.md.zip",
     "多线程笔记.md.zip",
     "技术总览图.canvas",
-    "socket",
+    "通信",
     "多线程"
   ]
 }
