@@ -4,21 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "11c1c7e061667a76",
+        "id": "dfee54fdbd0a13f7",
         "type": "tabs",
         "children": [
           {
-            "id": "86c41db1e1107687",
+            "id": "a6ac1430487f8635",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "示波器项目记录/显示端 数据优化算法.md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "显示端 数据优化算法"
+              "title": "新标签页"
             }
           }
         ]
@@ -99,7 +95,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "示波器项目记录/显示端 数据优化算法.md",
+                "file": "示波器项目记录/一些算法说明.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -118,7 +114,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "示波器项目记录/显示端 数据优化算法.md",
+                "file": "示波器项目记录/一些算法说明.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -161,7 +157,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "示波器项目记录/显示端 数据优化算法.md",
+                "file": "示波器项目记录/一些算法说明.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -189,10 +185,20 @@
       "bases:新建数据库": false
     }
   },
-  "active": "86c41db1e1107687",
+  "active": "a6ac1430487f8635",
   "lastOpenFiles": [
-    "通信/CRC校验算法.md",
+    "DTFT_DFT_FFT_STFT_离散频率理解笔记.md",
+    "示波器项目记录/一些算法说明.md",
+    "示波器项目记录/一些设计注意事项.md",
+    "示波器项目记录/UI-时间-LOD 关系笔记.md",
     "示波器项目记录/显示端 数据优化算法.md",
+    "示波器项目记录/RingBuffer 与 MinMax LOD 环形数据问题记录.md",
+    "示波器项目记录/显示窗口 实时显示与磁盘回放场景分离.md",
+    "示波器项目记录/UDP 数据顺序控制.md",
+    "多线程笔记/线程池.md",
+    "多线程笔记/Qt多线程.md",
+    "通信/Qt QUdpsocket.md",
+    "通信/CRC校验算法.md",
     "示波器项目记录",
     "医疗相关技能/学习计划表/SaMD介绍.md",
     "医疗相关技能/学习计划表/DICOM协议.md",
@@ -202,8 +208,6 @@
     "医疗相关技能/学习计划表.md",
     "医疗相关技能/医疗软件质量体系.md",
     "医疗相关技能/医疗设备通信.md",
-    "多线程笔记/Qt多线程.md",
-    "多线程笔记/线程池.md",
     "医疗相关技能.md/风险管理.md",
     "医疗相关技能/影像设备相关.md",
     "医疗相关技能/学习计划表",
@@ -213,14 +217,6 @@
     "多线程笔记",
     "医疗相关技能.md/其他技能.md",
     "医疗相关技能.md/学习计划表/SaMD介绍.md",
-    "医疗相关技能.md/学习计划表/DICOM协议.md",
-    "医疗相关技能.md/学习计划表/软件质量协议.md",
-    "医疗相关技能.md/学习计划表/入门知识.md",
-    "多线程笔记.md/Qt多线程.md",
-    "多线程笔记.md/线程池.md",
-    "学习计划表/DICOM协议.md",
-    "学习计划表/软件质量协议.md",
-    "学习计划表/SaMD介绍.md",
     "医疗相关技能.md/学习计划表",
     "学习计划表",
     "医疗相关技能.md.zip",
